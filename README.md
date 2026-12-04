@@ -68,6 +68,16 @@ class Ibrohim:
 </tr>
 </table>
 
+### 🔭 Hozir nima ustida ishlayapman
+- 📚 **MoliyaBooks** — buxgalteriya va 1C bo'yicha 3 tilli (uz/ru/en) qo'llanma sayti: Django, admin panel, YouTube darslar
+- 📊 **Billz POS → Excel** — savdo, marja va CRM dashboardlarini har kuni avtomatik yangilaydigan Python pipeline + Telegram hisobot
+- 🐍 **SQL · Pandas · Power BI**'ni chuqurlashtirish
+
+### ⚡ Qiziqarli faktlar
+- 🧾 Buxgalteriyadan kelganman — balans, provodka va soliqni **ichidan** bilaman, shuning uchun raqamlar "nima uchun"ini tushunaman
+- 🌍 Saytlarimni odatda **3 tilda** (o'zbek, rus, ingliz) qilaman
+- 🤖 Bir ishni ikki marta qo'lda qilsam — uchinchisida **skript yozaman**
+
 ---
 
 ## 🔄 Ish jarayonim — ma'lumotdan qarorgacha
@@ -155,6 +165,14 @@ flowchart LR
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=IBROHIMSAFAYEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=uz" />
   <img height="165" src="https://streak-stats.demolab.com?user=IBROHIMSAFAYEV&theme=tokyonight&hide_border=true&locale=uz" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IBROHIMSAFAYEV&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&count_private=true&locale=uz" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=IBROHIMSAFAYEV&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
 </p>
 
 <p align="center">
