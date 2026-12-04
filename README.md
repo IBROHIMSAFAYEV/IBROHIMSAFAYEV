@@ -163,6 +163,14 @@ flowchart LR
 ## 📊 GitHub faolligi
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IBROHIMSAFAYEV/IBROHIMSAFAYEV/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IBROHIMSAFAYEV/IBROHIMSAFAYEV/output/github-snake.svg" />
+    <img alt="Hissalar iloni" width="95%" src="https://raw.githubusercontent.com/IBROHIMSAFAYEV/IBROHIMSAFAYEV/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=IBROHIMSAFAYEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=uz" />
   <img height="165" src="https://streak-stats.demolab.com?user=IBROHIMSAFAYEV&theme=tokyonight&hide_border=true&locale=uz" />
 </p>
