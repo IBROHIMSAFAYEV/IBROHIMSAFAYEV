@@ -117,8 +117,8 @@ flowchart LR
 ## 🏆 Sertifikat va yutuqlar
 
 <p align="center">
-  <a href="https://www.hackerrank.com/profile/ibomir600">
-    <img src="assets/hackerrank-badges.png" alt="HackerRank badges: Problem Solving va Python, har biri 5 yulduz" />
+  <a href="https://www.hackerrank.com/profile/ibomir600" title="HackerRank profilimni ko'rish">
+    <img src="assets/hackerrank-badges.svg" width="420" alt="HackerRank badges: Problem Solving va Python, har biri 5 yulduz" />
   </a>
 </p>
 
