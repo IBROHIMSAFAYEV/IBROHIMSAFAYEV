@@ -114,6 +114,26 @@ flowchart LR
 
 ---
 
+## 🏆 Sertifikat va yutuqlar
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/ibomir600">
+    <img src="assets/hackerrank-badges.png" alt="HackerRank badges: Problem Solving va Python, har biri 5 yulduz" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.hackerrank.com/certificates/1eab04b6a574"><img src="https://img.shields.io/badge/HackerRank-Python_(Basic)_Verified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+  <a href="https://www.hackerrank.com/profile/ibomir600"><img src="https://img.shields.io/badge/HackerRank-Problem_Solving_★★★★★-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  🐍 <b>Python domain:</b> 115/115 masala &nbsp;•&nbsp; 🧩 <b>Problem Solving (Algorithms + Data Structures):</b> 563/563 masala<br/>
+  Barcha yechimlar: <a href="https://github.com/IBROHIMSAFAYEV/hackerrank-python-practice">hackerrank-python-practice</a> repozitoriyasida
+</p>
+
+---
+
 ## 🚀 Loyihalarim
 
 ### 📊 Data & Dashboard
@@ -179,6 +199,7 @@ flowchart LR
 - [x] Buxgalteriyadan ma'lumotlar tahliliga o'tish
 - [x] Retail kompaniyada Data Analyst sifatida ishlash
 - [x] Django'da to'liq saytlar va Telegram botlar qurish
+- [x] HackerRank'da Python va Problem Solving bo'yicha 5 yulduzli nishon olish
 - [ ] Power BI va SQL bo'yicha xalqaro sertifikat olish
 - [ ] Machine Learning asoslarini biznes prognozlariga qo'llash
 
