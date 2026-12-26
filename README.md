@@ -185,20 +185,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IBROHIMSAFAYEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=uz" />
   <img height="165" src="https://streak-stats.demolab.com?user=IBROHIMSAFAYEV&theme=tokyonight&hide_border=true&locale=uz" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IBROHIMSAFAYEV&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&count_private=true&locale=uz" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=IBROHIMSAFAYEV&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=IBROHIMSAFAYEV&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
