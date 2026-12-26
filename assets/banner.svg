@@ -1,0 +1,6 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="420" fill="#000000"/>
+  <text x="600" y="218" text-anchor="middle" dominant-baseline="middle"
+        font-family="SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"
+        font-size="26" fill="#ffffff" letter-spacing="0.5">df.groupby('region')['sales'].sum().sort_values(ascending=False)</text>
+</svg>

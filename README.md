@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Mirzahalilov%20Ibrohim&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Python%20%26%20Django%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="banner" />
+  <img src="assets/banner.svg" width="100%" alt="banner" />
 </p>
 
 <p align="center">
@@ -26,24 +26,9 @@
 
 ## 👨‍💻 Men haqimda
 
-> **EN:** Data analyst with an accounting background — I turn raw retail and finance data into dashboards,
-> KPIs and automated reports, and build Django web apps & Telegram bots that remove manual work.
-
-```python
-from dataclasses import dataclass, field
-
-@dataclass
-class Ibrohim:
-    ism: str        = "Mirzahalilov Ibrohim"
-    lavozim: str    = "Business & Data Analyst"
-    kompaniya: str  = "MCHJ Omal Retail"
-    tajriba: dict   = field(default_factory=lambda: {"Buxgalteriya": "2023–2025", "Data Analytics": "2025 – hozir"})
-    stack: list     = field(default_factory=lambda: ["Excel", "SQL", "Power BI", "Python", "Pandas", "Django"])
-    fokus: list     = field(default_factory=lambda: ["Savdo tahlili", "KPI dashboardlar", "Moliyaviy hisobot", "Avtomatlashtirish"])
-
-    def missiya(self) -> str:
-        return "Xom ma'lumot → aniq ko'rsatkich → to'g'ri biznes qaror 📈"
-```
+<p align="center">
+  <img src="assets/about-card.svg" width="100%" alt="about me" />
+</p>
 
 <table>
 <tr>
