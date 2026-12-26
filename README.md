@@ -118,7 +118,11 @@ flowchart LR
 
 <p align="center">
   <a href="https://www.hackerrank.com/profile/ibomir600" title="HackerRank profilimni ko'rish">
-    <img src="assets/hackerrank-badges.svg" width="420" alt="HackerRank badges: Problem Solving va Python, har biri 5 yulduz" />
+    <img src="assets/badge-problem-solving.png" width="190" alt="HackerRank Problem Solving badge, 5 yulduz" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/ibomir600" title="HackerRank profilimni ko'rish">
+    <img src="assets/badge-python.png" width="190" alt="HackerRank Python badge, 5 yulduz" />
   </a>
 </p>
 
