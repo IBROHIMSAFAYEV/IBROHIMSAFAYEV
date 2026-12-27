@@ -128,6 +128,10 @@ flowchart LR
   <a href="https://www.hackerrank.com/profile/ibomir600" title="HackerRank profilimni ko'rish">
     <img src="assets/badge-sql.png" width="190" alt="HackerRank SQL badge, 5 yulduz" />
   </a>
+  &nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/domains/mathematics" title="HackerRank Mathematics domain natijalarini ko'rish">
+    <img src="assets/badge-mathematics.png" width="190" alt="Mathematics domain, 224/283 masala yechilgan (rasmiy HackerRank badge emas, shaxsiy progress belgisi)" />
+  </a>
 </p>
 
 <p align="center">
