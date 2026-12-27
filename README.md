@@ -130,7 +130,7 @@ flowchart LR
   </a>
   &nbsp;&nbsp;
   <a href="https://www.hackerrank.com/domains/mathematics" title="HackerRank Mathematics domain natijalarini ko'rish">
-    <img src="assets/badge-mathematics.png" width="190" alt="Mathematics domain badge, 5 yulduz (257/283 masala, shaxsiy belgi)" />
+    <img src="assets/badge-mathematics.png" width="190" alt="Mathematics domain badge, 5 yulduz (282/283 masala, shaxsiy belgi)" />
   </a>
 </p>
 
@@ -141,7 +141,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  🐍 <b>Python domain:</b> 115/115 masala &nbsp;•&nbsp; 🧩 <b>Problem Solving (Algorithms + Data Structures):</b> 563/563 masala &nbsp;•&nbsp; 🗄️ <b>SQL domain:</b> 58/58 masala &nbsp;•&nbsp; 🧮 <b>Mathematics domain:</b> 224/283 masala<br/>
+  🐍 <b>Python domain:</b> 115/115 masala &nbsp;•&nbsp; 🧩 <b>Problem Solving (Algorithms + Data Structures):</b> 563/563 masala &nbsp;•&nbsp; 🗄️ <b>SQL domain:</b> 58/58 masala &nbsp;•&nbsp; 🧮 <b>Mathematics domain:</b> 282/283 masala<br/>
   Barcha yechimlar: <a href="https://github.com/IBROHIMSAFAYEV/hackerrank-python-practice">hackerrank-python-practice</a> repozitoriyasida
 </p>
 
