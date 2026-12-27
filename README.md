@@ -137,7 +137,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  🐍 <b>Python domain:</b> 115/115 masala &nbsp;•&nbsp; 🧩 <b>Problem Solving (Algorithms + Data Structures):</b> 563/563 masala &nbsp;•&nbsp; 🗄️ <b>SQL domain:</b> 58/58 masala<br/>
+  🐍 <b>Python domain:</b> 115/115 masala &nbsp;•&nbsp; 🧩 <b>Problem Solving (Algorithms + Data Structures):</b> 563/563 masala &nbsp;•&nbsp; 🗄️ <b>SQL domain:</b> 58/58 masala &nbsp;•&nbsp; 🧮 <b>Mathematics domain:</b> 224/283 masala<br/>
   Barcha yechimlar: <a href="https://github.com/IBROHIMSAFAYEV/hackerrank-python-practice">hackerrank-python-practice</a> repozitoriyasida
 </p>
 
