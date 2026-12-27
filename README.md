@@ -130,7 +130,7 @@ flowchart LR
   </a>
   &nbsp;&nbsp;
   <a href="https://www.hackerrank.com/domains/mathematics" title="HackerRank Mathematics domain natijalarini ko'rish">
-    <img src="assets/badge-mathematics.png" width="190" alt="Mathematics domain, 224/283 masala yechilgan (rasmiy HackerRank badge emas, shaxsiy progress belgisi)" />
+    <img src="assets/badge-mathematics.png" width="190" alt="Mathematics domain badge, 5 yulduz (257/283 masala, shaxsiy belgi)" />
   </a>
 </p>
 
